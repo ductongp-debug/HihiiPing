@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset insetLeft="@0x7f060019" insetRight="@0x7f060019" insetTop="@0x7f060019" insetBottom="@0x7f060019"><selector><item state_checked="false" state_pressed="false"><layer-list><item drawable="@0x7f070055" /><item drawable="@0x7f070047" /></layer-list></item><item><layer-list><item drawable="@0x7f070054" /><item drawable="@0x7f070047" /></layer-list></item></selector></inset>

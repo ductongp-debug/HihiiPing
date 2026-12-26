@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector><item state_enabled="true" state_pressed="true"><objectAnimator duration="@0x7f0a000b" valueTo="@0x7f0600ad" valueType="0" propertyName="translationZ" /></item><item state_enabled="true"><objectAnimator duration="@0x7f0a000b" valueTo="0" valueType="0" propertyName="translationZ" /></item><item><objectAnimator duration="0" valueTo="0" valueType="0" propertyName="translationZ" /></item></selector>

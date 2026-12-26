@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set shareInterpolator="false"><scale interpolator="@0x010a0006" duration="@0x7f0a0000" pivotX="1073741872" pivotY="256" fromXScale="1065353216" toXScale="1063675494" fromYScale="1065353216" toYScale="1063675494" /><alpha interpolator="@0x010a0006" duration="@0x7f0a0001" fromAlpha="1065353216" toAlpha="0" /></set>

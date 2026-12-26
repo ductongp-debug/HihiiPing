@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector exitFadeDuration="@0x010e0001"><item state_pressed="true" drawable="@0x7f07007d" /><item state_pressed="false" drawable="@0x7f07007c" /></selector>

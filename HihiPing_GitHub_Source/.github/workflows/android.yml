@@ -1,0 +1,33 @@
+name: HihiPing source validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check source bundle and explain build blockers
+        shell: bash
+        run: |
+          set -e
+          test -d app/src/main/java || { echo 'Missing Java source directory'; exit 1; }
+          JAVA_COUNT=$(find app/src/main/java -name '*.java' | wc -l)
+          echo "Java files: $JAVA_COUNT"
+          if [ ! -f gradlew ] || [ ! -f settings.gradle ] && [ ! -f settings.gradle.kts ]; then
+            echo '::error::Not a Gradle Android project: Gradle wrapper/settings are missing.'
+          fi
+          if grep -R -n -m 1 -E '(^|[;[:space:]])v[0-9]+[[:space:]]*=' app/src/main/java --include='*.java'; then
+            echo '::error::Decompiler pseudo-code detected in Java sources (for example v0 = ...). These files cannot be compiled by javac as-is.'
+          fi
+          if [ ! -f app/src/main/AndroidManifest.xml ]; then
+            echo '::error::Active app/src/main/AndroidManifest.xml is missing.'
+          fi
+          if [ ! -d app/src/main/jniLibs ]; then
+            echo '::warning::No jniLibs directory found; verify whether the original app requires native libraries.'
+          fi
+          echo 'Validation completed. This workflow intentionally does not claim to build an APK.'
+          echo 'Provide the original working APK or genuine Android Studio/Gradle source to reconstruct a buildable project.'

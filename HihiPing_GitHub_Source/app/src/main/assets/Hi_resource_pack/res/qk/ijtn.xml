@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector><item state_enabled="true" state_liftable="true" state_lifted="false"><objectAnimator duration="@0x7f0a0002" valueTo="1" valueType="0" propertyName="elevation" /></item><item state_enabled="true"><objectAnimator duration="@0x7f0a0002" valueTo="@0x7f060055" valueType="0" propertyName="elevation" /></item><item><objectAnimator duration="0" valueTo="0" valueType="0" propertyName="elevation" /></item></selector>

@@ -1,0 +1,16 @@
+BUILD STATUS: NOT BUILDABLE YET
+
+Verified from supplied archives:
+- 804 .java files extracted from Hihi java.zip.
+- Decoded partial Hi resource archive extracted under app/src/main/assets/Hi_resource_pack.
+- Decoded manifest retained at repository root for inspection.
+
+Blocking issues:
+1. Java files are decompiler pseudo-code, not valid Java source.
+2. No Gradle project files or Gradle wrapper were supplied.
+3. No active app/src/main/AndroidManifest.xml was supplied/validated.
+4. resources.arsc remains binary; obfuscated resource folders are not mapped to Android resource types.
+5. Native libraries are not included in the supplied Java archive.
+
+The GitHub workflow validates and reports these blockers; it does not produce a fake APK.
+Required next input: original working HihiPing APK (same version), or genuine Android Studio project/Gradle source and any required .so files.

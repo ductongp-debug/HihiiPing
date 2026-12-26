@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set><objectAnimator interpolator="@0x7f0b0003" duration="200" startOffset="0" propertyName="opacity" /><objectAnimator interpolator="@0x7f0b0003" duration="200" startOffset="0" propertyName="scale" /><objectAnimator interpolator="@0x7f0b0001" duration="0" startOffset="0" propertyName="iconScale" /></set>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset insetLeft="@0x7f06002d" insetRight="@0x7f06002d" insetTop="@0x7f06002e" insetBottom="@0x7f06002c"><selector><item state_enabled="false"><nine-patch src="@0x7f070055" tint="?0x7f030089" alpha="?0x01010033" /></item><item state_focused="false" state_pressed="false"><nine-patch src="@0x7f070055" tint="?0x7f030089" /></item><item><nine-patch src="@0x7f070054" tint="?0x7f030087" /></item></selector></inset>

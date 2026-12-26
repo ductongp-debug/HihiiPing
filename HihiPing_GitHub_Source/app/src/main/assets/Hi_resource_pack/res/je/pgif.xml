@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list><item id="@0x01020000" drawable="@0x7f070043" /><item id="@0x0102000f"><scale scaleWidth="100%"><selector><item state_enabled="false"><color color="@0x0106000d" /></item><item drawable="@0x7f070042" /></selector></scale></item><item id="@0x0102000d"><scale scaleWidth="100%"><selector><item state_enabled="false"><color color="@0x0106000d" /></item><item drawable="@0x7f070042" /></selector></scale></item></layer-list>

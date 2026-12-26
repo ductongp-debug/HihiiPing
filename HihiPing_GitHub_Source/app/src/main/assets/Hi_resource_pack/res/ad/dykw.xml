@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector><item state_checked="true" id="@0x7f0900b7" drawable="@0x7f07005f" /><item id="@0x7f090058" drawable="@0x7f070060" /><transition drawable="@0x7f07005c" toId="@0x7f0900b7" fromId="@0x7f090058" /><transition drawable="@0x7f07005b" toId="@0x7f090058" fromId="@0x7f0900b7" /></animated-selector>

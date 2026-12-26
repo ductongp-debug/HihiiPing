@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector><item state_window_focused="false" drawable="@0x0106000d" /><item state_focused="true" state_enabled="false" state_pressed="true" drawable="@0x7f070037" /><item state_focused="true" state_enabled="false" drawable="@0x7f070037" /><item state_focused="true" state_pressed="true" drawable="@0x7f070035" /><item state_focused="false" state_pressed="true" drawable="@0x7f070035" /><item state_focused="true" drawable="@0x7f070030" /></selector>
